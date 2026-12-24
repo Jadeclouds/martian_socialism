@@ -28,7 +28,7 @@ The {!<span style="color: #D3C24D;"><strong>MNLP</strong></span>!} must face rea
 
 @mnlp_budget_cuts
 view-if: mnlp_in_government = 1
-on-arrival: capitalist_class_mnlp += 3; indipendent_capitalist_class_mnlp += 3; mnlp_relation += 5; coalition_dissent -= 2; technicians_spm -= 5; miners_spm -= 6; technicians_plfm += 5 if plfm_in_government == 0; miners_plfm += 6 if plfm_in_government == 0; plfm_relation -= 10 if plfm_in_government == 1; technicians_ffm -= 5 if plfm_in_government == 1; miners_ffm -= 6 if plfm_in_government == 1; coalition_dissent += 1 if plfm_in_government == 1; left_dissent += 10; progressist_dissent += 5; budget += 1
+on-arrival: capitalist_class_mnlp += 3; indipendent_capitalist_class_mnlp += 3; mnlp_relation += 5; coalition_dissent -= 2; technicians_spm -= 5; miners_spm -= 6; technicians_plfm += 5 if plfm_in_government == 0; miners_plfm += 6 if plfm_in_government == 0; plfm_relation -= 10 if plfm_in_government == 1; technicians_ffm += 5 if plfm_in_government == 1; miners_ffm += 6 if plfm_in_government == 1; coalition_dissent += 1 if plfm_in_government == 1; left_dissent += 10; progressist_dissent += 5; budget += 1
 unavailable-subtitle: The {!<span style="color: #540808;"><strong>PLFM</strong></span>!} has promised to bring down the coalition, should this happen.
 choose-if: plfm_relation >= 30 or plfm_in_government = 0 
 
