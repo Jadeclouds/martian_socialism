@@ -64,6 +64,7 @@ const tooltipList = [
     img: "img/maoism_ideology.png",
   },
 
+  {
    searchString: ["ACCELLERATIONISM"],
     mainText: "Accellerationism",
     subText: "Accellerationism believes in the hastening of economic, social, and energetic developement, proposing that instead of avoiding the crises and challenges that developement may create, humanity should seek to slingshot off the momentum these provide. Following the crisis of Classical Accellerationism in the aftermath of the failures of electronic computing in reaching a digital singularity, most modern accellerationists (also neo-accellerationists or bio-accellerationists) subscribe to the works of Dr. Averie Gregory and Hero research on bio-computing.",
