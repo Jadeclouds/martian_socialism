@@ -63,6 +63,12 @@ const tooltipList = [
     subText: "This ideology is a variant of <strong>Communism</strong><br><br>Marxism–Leninism–Maoism (MLM) is a political philosophy that synthesizes classical Marxist analysis, Leninist party organization, and Maoist strategy. Formally developed in the late 20th century, its proponents consider it the final stage of Marxist philosophy, asserting that its principles are universally applicable rather than limited to specific historical conditions. MLM emphasizes anti-imperialism and continuous class struggle to prevent capitalist restoration following a socialist revolution.",
     img: "img/maoism_ideology.png",
   },
+
+   searchString: ["ACCELLERATIONISM"],
+    mainText: Accellerationism",
+    subText: "Accellerationism believes in the hastening of economic, social, and energetic developement, proposing that instead of avoiding the crises and challenges that developement may create, humanity should seek to slingshot off the momentum these provide. Following the crisis of Classical Accellerationism in the aftermath of the failures of electronic computing in reaching a digital singularity, most modern accellerationists (also neo-accellerationists or bio-accellerationists) subscribe to the works of Dr. Averie Gregory and Hero research on bio-computing.",
+    img: "img/accellerationism_ideology.png",
+  },
   
   {
     searchString: ["gclm"],
@@ -98,6 +104,7 @@ const colourList = [
   { words: ["LIBERALISM", "Liberalism"], colour: "#D3C24D", style: "font-weight: bold;", transform: "Liberalism" },
   { words: ["MARKET LIBERALISM", "Market Liberalism"], colour: "#D3C24D", style: "font-weight: bold;", transform: "Market Liberalism" },
   { words: ["MARXISM LENINISM MAOISM", "Marxism Leninism Maoism"], colour: "#540808", style: "font-weight: bold;", transform: "Marxism–Leninism–Maoism" },
+  { words: ["ACCELLERATIONISM", "Accellerationism"], colour: "#12DB95", style: "font-weight: bold;", transform: Accellerationism" },
 
   { words: ["GCLM", "gclm"], colour: "#78344B", style: "font-weight: bold;", transform: "GCLM" },
   { words: ["MFPE", "mfpe"], colour: "#0086AB", style: "font-weight: bold;", transform: "MFPE" },
