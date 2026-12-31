@@ -113,6 +113,7 @@ const colourList = [
   { words: ["MARKET LIBERALISM", "Market Liberalism"], colour: "#D3C24D", style: "font-weight: bold;", transform: "Market Liberalism" },
   { words: ["MARXISM LENINISM MAOISM", "Marxism Leninism Maoism"], colour: "#540808", style: "font-weight: bold;", transform: "Marxism–Leninism–Maoism" },
   { words: ["ACCELLERATIONISM", "Accellerationism"], colour: "#12DB95", style: "font-weight: bold;", transform: "Accellerationism" },
+  { words: ["NATIONAL SYNDACALISM", "National Syndacalism"], colour: "#5C3F1A", style: "font-weight: bold;", transform: "National-Syndacalism" },
 
   { words: ["GCLM", "gclm"], colour: "#78344B", style: "font-weight: bold;", transform: "GCLM" },
   { words: ["MFPE", "mfpe"], colour: "#0086AB", style: "font-weight: bold;", transform: "MFPE" },
