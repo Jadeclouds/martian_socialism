@@ -67,8 +67,15 @@ const tooltipList = [
   {
    searchString: ["ACCELLERATIONISM"],
     mainText: "Accellerationism",
-    subText: "Accellerationism believes in the hastening of economic, social, and energetic developement, proposing that instead of avoiding the crises and challenges that developement may create, humanity should seek to slingshot off the momentum these provide. Following the crisis of Classical Accellerationism in the aftermath of the failures of electronic computing in reaching a digital singularity, most modern accellerationists (also neo-accellerationists or bio-accellerationists) subscribe to the works of Dr. Averie Gregory and Hero research on bio-computing.",
+    subText: "Accellerationism believes in the hastening of economic, social, and energetic developement, proposing that instead of avoiding the crises and challenges that developement may create, humanity should seek to slingshot off the momentum these provide. Following the crisis of Classical Accellerationism in the aftermath of the failures of electronic computing in reaching a digital singularity, most modern accellerationists (also neo-accellerationists or bio-accellerationists) subscribe to the works of Dr. Averie Gregory and her research on bio-computing.",
     img: "img/accellerationism_ideology.png",
+  },
+
+ {
+   searchString: ["NATIONAL SYNDACALISM"],
+    mainText: "National-Syndacalism",
+    subText: "This ideology is a variant of <strong>Third Position</strong><br><br>National-Syndacalism is a protofascist ideology that takes inspiration from socialist syndacalism, fundamentally replacing internationalist class solidarity with interclass national solidarity. National-Syndacalists believe ",
+    img: "img/natsyn_ideology.png",
   },
   
   {
